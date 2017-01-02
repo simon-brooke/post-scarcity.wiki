@@ -8,4 +8,4 @@ Given this, any fully qualified pathname of any object in any namespace will alw
 
 I think something like this can be made to work, but I'm not certain!
 
-See also [namespaces].
+See also [[namespaces]].
