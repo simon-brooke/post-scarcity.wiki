@@ -14,3 +14,4 @@ When Linus Torvalds sat down in his bedroom to write Linux, he had something usa
 * [[cons space]]
 * [[vector space]]
 * [[core functions]]
+* [[system-private functions]]
