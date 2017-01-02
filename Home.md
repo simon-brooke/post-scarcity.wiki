@@ -26,4 +26,5 @@ When Linus Torvalds sat down in his bedroom to write Linux, he had something usa
 * [[vector space]]
 * [[core functions]]
 * [[system-private functions]]
+* [[other really tricky bits]]
 * [[users]]
