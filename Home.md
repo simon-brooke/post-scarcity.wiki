@@ -11,6 +11,7 @@ When Linus Torvalds sat down in his bedroom to write Linux, he had something usa
 # Contents
 
 * [[plan overview]]
+* [[mutability]]
 * [[cons space]]
 * [[vector space]]
 * [[core functions]]
