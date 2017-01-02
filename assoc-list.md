@@ -1,0 +1,1 @@
+An association list, being a list each of whose elements is a pair, where in each pair the first element is deemed to be the key and the second the value of that key.
