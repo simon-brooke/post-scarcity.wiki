@@ -1,1 +1,1 @@
-See [mutability].
+See [[mutability]].
