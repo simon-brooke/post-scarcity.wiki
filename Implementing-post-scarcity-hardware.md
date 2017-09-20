@@ -23,7 +23,7 @@ OK, OK, this cobe is a pretty concept, but let's get real. Using one core of eac
 64 core ARM chips already exist:
 
 1. [Qualcom Hydra](https://eltechs.com/hydra-is-the-name-of-qualcomms-64-core-arm-server-processor/) - 64 of 64 bit cores;
-2. [https://www.nextplatform.com/2016/09/01/details-emerge-chinas-64-core-arm-chip/) - frustratingly this does not say whether cores are 32 or 64 bit.
+2. [Phytium Mars](https://www.nextplatform.com/2016/09/01/details-emerge-chinas-64-core-arm-chip/) - frustratingly this does not say whether cores are 32 or 64 bit.
 
 There are other interesting chips which aren't strictly 64 core:
 
