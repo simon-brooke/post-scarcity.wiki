@@ -5,7 +5,7 @@ A regularity may also have an association of methods, that is, functions which a
 But, for example, if we have a regularity whose members represent companies, and those companies each have employees, then there might be a method `:payroll` of companies which might internally look like:
 
 ```
-(defun payroll (company)
+(lambda (company)
     (reduce + (map do-something-to-get-salary (:employees company))))
 ```
 
@@ -18,3 +18,5 @@ which would be accessed
 ```
 
 But salary is not a property of a company, it's a property of an employee; so what is this thing called `do-something-to-get-salary`? It's a method on the regularity of employees, so in this example, is is `::shared:pool:employees:methods:salary`.
+
+There are issues that I haven't resolved yet about the mutability of regularities and homogeneities; obviously, in order to provide multi-user visibility of current values of shared data, some regularities must be mutable. But mutability has potentially very serious perfomance issues for the hypercube architecture, so I think that in general they should not be.
